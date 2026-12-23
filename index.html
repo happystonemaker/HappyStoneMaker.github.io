@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Happy Stones</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="happystones.css">
+
+    <!-- 1. Link the Open Sans font from Google Fonts - CANT GET THIS TO WORK-->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet"> -->
+
+    <style>
+      /* h1: Title text: near black*/
+      h1 {font-family: "Georgia", Times, serif; color:#000000; font-size:85px; font-weight:normal; text-align: center}
+      /* h2 Button text: white */
+      h2 {font-family: "Calibri Light", Helvetica, sans-serif; color:#605E5E; font-size:22px; font-weight:normal; text-align: center; max-width: 750px;margin: 0 auto;}
+      /* h3 footer text */
+      h3 {font-family: "Calibri Light", Helvetica, sans-serif; color:#605E5E; font-size:16px; font-weight:normal; text-align: center; max-width: 750px;margin: 0 auto;}
+
+
+      body {
+        margin: 0;
+        /* Set your background image */
+        background-image: url('images/Beach sand stones.jpg');
+        /* Keep it fixed while scrolling */
+        background-attachment: fixed;s
+        /* Scale it to cover the whole screen */
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+
+      .content {
+        /* Add a semi-transparent background to your text so it stays readable */
+        background-color: rgba(255, 255, 255, 255);
+        margin: 350px auto;
+        padding: 10px;
+
+      }
+
+      /* To display the logo at the top of the page */
+      .logo-container {
+        display: flex;
+        justify-content: center; /* Centers horizontally */
+        align-items: center;     /* Centers vertically (if the header has a set height) */
+      }
+
+      /* To display the images of the happy stones */
+      .image-grid {
+        display: grid;
+        /* Creates 3 equal columns; the 4th image automatically wraps to row 2 */
+        grid-template-columns: repeat(3, 300px);
+        /* Centers the grid tracks horizontally within the container */
+        justify-content: center;
+        /* Centers each image inside its individual grid cell */
+        place-items: center;
+      }
+
+      .image-grid img {
+        width: 60%;       /* Ensures images fill their grid cell */
+        height: auto;      /* Keeps the original aspect ratio */
+        display: block;    /* Removes tiny bottom whitespace under images */
+        object-fit: cover; /* Optional: crops images neatly if you set a fixed height */
+      }
+
+      /* To center the single images of the message and the golden stone */
+      .center-img {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+    </style>
+  </head>
+
+  <body>
+
+    <header class="logo-container">
+      <img src="images/Happy Stones logo.png" alt="Happy Stones logo" style="padding-top: 250px">
+    </header>
+
+    <div class="content">
+        <h1>the stone maker</h1>
+        <h2><em>June 2018</em> - You are invited to a community adventure project in Lunenburg.</h2>
+        <br>
+        <h2>The Stone Maker has painted forty black and white Happy Stones and left them around Lunenburg for you to find.</h2>
+        <br>
+        <h2>You can keep the stones you find if you like them, and each of them carries a letter on the back, part of a
+          message which leads to the location of the last Happy Stone: the Golden Stone.</h2>
+        <br>
+        <h2>This location can only be discovered when all the Stone Finders come together
+          to share the letters on the back of their stones and discover the message.</h2>
+        <!-- Add more content to make the page tall enough to scroll -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <div class="content">
+        <h1>the stone finders</h1>
+        <h2>When you find a stone, take a picture and tell the others what the stone's letter and number are.
+          Let's see if all the Stone Finders can work together to discover the message leading to the location of the Golden Stone.​</h2>
+        <br>
+        <h2>This is the secret message so far. </h2>
+        <br>
+        <h2>Do you have a stone you haven't shared? Have you looked on your front steps? Asked your neighbour?</h2>
+        <br>
+        <h2>Help someone find the Gold Stone by sharing your stone in the comments page</h2>
+        <br>
+        <img src="images/secret message.png" alt="Image of the secret message" class="center-img" style="max-width: 75%; height: auto;">
+        <!-- Add more content to make the page tall enough to scroll -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <div class="content">
+        <h1>some happy stones</h1>
+        <div class="image-grid">
+          <img src="images/Stone 01.JPG" alt="Image of happy stone 1">
+          <img src="images/Stone 02.JPG" alt="Image of happy stone 2">
+          <img src="images/Stone 03.JPG" alt="Image of happy stone 3">
+          <img src="images/Stone 04.JPG" alt="Image of happy stone 4">
+          <img src="images/Stone 05.JPG" alt="Image of happy stone 5">
+          <img src="images/Stone 06.JPG" alt="Image of happy stone 6">
+        </div>
+        <!-- Add more content to make the page tall enough to scroll -->
+        <div style="height: 100px;"></div>
+    </div>
+
+    <div class="content">
+        <h1>the golden stone</h1>
+        <h2>Of all the happy stones, there is one that is more special.
+            If you can find its location, it's yours ... then come back and share your discovery in the discussion.</h2>
+        <br>
+        <img src="images/golden stone.jpg" alt="Image of the golden stone" class="center-img" style="max-width: 15%; height: auto;">
+        <br>
+        <br>
+        <br>
+        <h3>©HappyStones 2015</h3>
+        <h3>happystonemaker@gmail.com</h3>
+
+    </div>
+
+
+  </body>
+</html>
