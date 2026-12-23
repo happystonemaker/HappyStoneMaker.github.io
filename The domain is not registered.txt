@@ -1,2 +1,4 @@
 This is a github website only, I do not own the domain any longer
 (I let it lapse when the project was over)
+
+use https://happystonemaker.github.io/ to access the website
